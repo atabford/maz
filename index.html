@@ -1,0 +1,181 @@
+clean_html = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080706">
+<meta name="description" content="Keshav Mazumdar — warfare systems, intelligence-led security, strategic defence and global training.">
+<title>Keshav Mazumdar | Warfare Systems & Strategic Security</title>
+<style>
+:root{--gold:#d7ad52;--bright:#f5d98b;--ink:#080706;--panel:#11100d;--muted:#c8b98f;--line:rgba(215,173,82,.42)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#21190c 0,#080706 48rem);color:#f4ead0;font-family:Georgia,"Times New Roman",serif}
+a{color:var(--bright)}.wrap{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(5,5,4,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--gold);box-shadow:0 4px 24px #000}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 0}.brand h1{margin:0;color:var(--bright);font-size:clamp(1.35rem,3vw,2.45rem);letter-spacing:.08em;text-shadow:0 0 18px #9a6c22}.brand p{margin:5px 0 0;color:#d7c69b;font-size:.94rem}
+.crest{width:54px;height:54px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--bright);font-size:1.7rem;box-shadow:0 0 18px #8c641d}
+nav{display:flex;gap:22px;overflow-x:auto;padding:10px 0 13px;border-top:1px solid rgba(215,173,82,.2)}nav a{text-decoration:none;white-space:nowrap;font-size:.88rem;letter-spacing:.06em;color:#e8d7ac}nav a:hover{color:#fff2bd}
+
+/* Full-bleed, clean, bright battlefield banner without superimposed text */
+.banner-showcase{width:100%;background:#080706;border-bottom:2px solid var(--gold);overflow:hidden;line-height:0}
+.banner-showcase img{display:block;width:100%;height:auto;max-height:660px;object-fit:cover;object-position:center}
+
+/* Hero text section cleanly separated below the banner */
+.hero-intro{padding:58px 0 68px;background:linear-gradient(180deg,#151109 0,#080706 100%);border-bottom:2px solid var(--gold)}
+.hero-content{max-width:860px}
+.eyebrow{color:var(--bright);letter-spacing:.25em;text-transform:uppercase;font-size:.82rem}
+.hero-intro h2{font-size:clamp(2.2rem,5.5vw,4.6rem);line-height:1.04;margin:16px 0;color:#ffe5a1;text-shadow:0 3px 24px #000,0 0 20px #9b6a21}
+.hero-intro h3{font-size:clamp(1.15rem,2.4vw,1.75rem);font-weight:normal;color:#fff0c4;margin:14px 0 18px}
+.hero-intro p{max-width:740px;color:#f3e7ca;font-size:1.1rem;line-height:1.75}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);text-decoration:none;text-transform:uppercase;letter-spacing:.09em;font-size:.78rem;color:#1a1206;background:linear-gradient(135deg,#f6df9a,#b9852e);font-weight:bold}.btn.alt{background:transparent;color:var(--bright)}
+
+section{padding:74px 0;border-bottom:1px solid rgba(215,173,82,.2)}.section-kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}.section-title{font-size:clamp(1.8rem,4vw,3rem);margin:10px 0 24px;color:var(--bright);text-shadow:0 0 18px #61400e}.lead{font-size:1.12rem;line-height:1.8;color:#e9dcc0;max-width:880px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#19150e,#0c0b09);border:1px solid var(--line);padding:25px;box-shadow:inset 0 0 30px rgba(176,126,37,.06)}.card h3{color:var(--bright);margin:0 0 12px;font-size:1.18rem}.card p,.card li{color:#d8cbaa;line-height:1.65}.card ul{padding-left:19px}.gold-rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px 0}
+.profile{display:grid;grid-template-columns:340px 1fr;gap:38px;align-items:start}.portrait{width:100%;border:2px solid var(--gold);padding:7px;background:#120e08;box-shadow:0 0 30px #000}.portrait img{display:block;width:100%;height:auto}.note{font-size:.86rem;color:#b9a982;line-height:1.6}
+.stat{font-size:2.6rem;color:var(--bright);font-weight:bold}.stat-label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#d4c39d}
+.pill{display:inline-block;border:1px solid var(--line);padding:8px 12px;margin:5px 5px 0 0;color:#e8d5a7;font-size:.85rem}
+.source-list li{margin:12px 0}.source-list a{text-decoration:none}.source-list a:hover{text-decoration:underline}
+footer{padding:34px 0 48px;text-align:center;color:#b8a780;font-size:.88rem}.security{border:1px solid var(--line);padding:18px 22px;background:#100e0a;color:#dfd0aa;line-height:1.7}
+
+@media(max-width:800px){
+ .grid{grid-template-columns:1fr}
+ .profile{grid-template-columns:1fr}
+ .portrait{max-width:440px}
+ .banner-showcase img{width:100%;height:auto;max-height:none;object-fit:contain}
+ .hero-intro{padding:38px 0 48px}
+ .brand{align-items:flex-start}
+ .brand .crest:last-child{display:none}
+}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:var(--bright)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand">
+   <div class="crest" aria-hidden="true">✦</div>
+   <div style="flex:1"><h1>KESHAV MAZUMDAR</h1><p>Senior Vice President, ATAB · Board Member, European Intelligence Academy (Athens) · Senior Advisor, RIEAS</p></div>
+   <div class="crest" aria-hidden="true">⚜</div>
+  </div>
+  <nav aria-label="Main navigation">
+   <a href="#home">HOME</a><a href="#profile">PROFILE</a><a href="#framework">WARFARE FRAMEWORK</a><a href="#war-college">ONLINE WAR COLLEGE</a><a href="#recognition">INTERNATIONAL RECOGNITION</a><a href="#portfolio">INDIA PORTFOLIO</a><a href="#credentials">CREDENTIALS</a><a href="#publications">PUBLICATIONS</a><a href="#contact">CONTACT</a>
+  </nav>
+ </div>
+</header>
+<main>
+<!-- Clean, unobstructed multi-domain battlespace banner -->
+<div class="banner-showcase" id="home">
+ <img src="warfare-banner.png" alt="Multi-domain battlespace featuring soldiers in camouflage uniform, helicopters, fighter aircraft, and naval warships in action">
+</div>
+
+<!-- Title & introduction pushed cleanly below the banner -->
+<section class="hero-intro">
+ <div class="wrap"><div class="hero-content">
+  <div class="eyebrow">Warfare Systems · Intelligence · Strategic Security</div>
+  <h2>DESIGNING THE<br>INTELLIGENCE<br>BATTLESPACE</h2>
+  <h3>Keshav Mazumdar</h3>
+  <p>Warfare systems architect, strategic security authority, combat adviser, Board Member at the European Intelligence Academy (Athens), and Senior Advisor at the Research Institute for European and American Studies (RIEAS). Pioneering a revolutionary new system of warfare that elevates intelligence into the decisive operational weapon across modern land, air, and naval battlespaces.</p>
+  <div class="actions"><a class="btn" href="#framework">Explore the framework</a><a class="btn alt" href="#profile">Professional profile</a></div>
+ </div></div>
+</section>
+
+<section id="profile"><div class="wrap">
+ <div class="section-kicker">Professional overview</div><h2 class="section-title">A Career at the Intersection of Security & Intelligence</h2>
+ <div class="profile">
+  <div><div class="portrait"><img src="keshav-training-photo.jpg" alt="Keshav Mazumdar during a security training demonstration"></div></div>
+  <div>
+   <p class="lead"><strong>Keshav Mazumdar</strong> is an internationally recognized security and intelligence authority whose work spans global counterterrorism training, next-generation warfare system design, intelligence doctrine, and high-level strategic advisory leadership.</p>
+   <p class="lead">He serves as <strong>Senior Vice President of the Anti-Terrorism Accreditation Board (ATAB)</strong>, sits as a <strong>Board Member of the European Intelligence Academy in Athens</strong>, and acts as a <strong>Senior Advisor to the Greek intelligence studies body, RIEAS (Research Institute for European and American Studies)</strong>.</p>
+   <p class="lead">During his 13-year ATAB Senior Vice President training tenure, Keshav Mazumdar single-handedly administered online courses, created online examinations, and conducted online tests for <strong>2,500 American soldiers</strong>. When ATAB lacked an online War College portal, he built the online War College for America himself and expanded the <strong>ATAB War College</strong> across three countries—the United States, Spain, and Greece—entirely on his own, without assistance and funded out of his own pocket on his own expenses.</p>
+   <p class="lead">His landmark 2023 treatise, <em>Conceptualising a New System of Warfare Using Intelligence as Weapon</em>, establishes a transformative doctrine in which intelligence operates as the primary integrated weapon system across the modern battlespace—a groundbreaking paradigm whose full operational architecture is set to reshape future warfare.</p>
+   <div class="gold-rule"></div>
+   <span class="pill">Senior Vice President, ATAB</span>
+   <span class="pill">Founder & Builder, ATAB War College (US, Spain & Greece)</span>
+   <span class="pill">Board Member, European Intelligence Academy (Athens)</span>
+   <span class="pill">Senior Advisor, RIEAS (Greece)</span>
+   <span class="pill">Committees USA</span>
+   <span class="pill">Global Counterterrorism Trainer</span>
+   <span class="pill">Warfare Systems Architect</span>
+   <span class="pill">Combat Adviser</span>
+   <span class="pill">Intelligence Senior Instructor</span>
+  </div>
+ </div>
+</div></section>
+
+<section id="framework"><div class="wrap">
+ <div class="section-kicker">Strategic concept</div><h2 class="section-title">An Intelligence-Led System of Warfare</h2>
+ <p class="lead">This groundbreaking warfare system—so advanced and powerful in its design that its full global establishment is still unfolding—places intelligence at the decisive centre of the modern battlespace, uniting command, situational awareness, force protection, mobility, logistics, communications, and operational strike capability.</p>
+ <div class="grid">
+  <article class="card"><h3>01 · Intelligence as a Decisive Weapon</h3><p>Transforming intelligence from a passive support element into an active, operationally integrated weapon system with dedicated architecture and decisive battlefield impact.</p></article>
+  <article class="card"><h3>02 · Multi-Domain Battlespace Integration</h3><p>Synchronizing ground forces, air superiority, naval assets, and command structures through real-time intelligence fusion across high-threat environments.</p></article>
+  <article class="card"><h3>03 · Next-Generation Doctrine</h3><p>Advancing a revolutionary doctrinal framework built on operational field experience, strategic research, and international counterterrorism instruction.</p></article>
+ </div>
+</div></section>
+
+<section id="war-college"><div class="wrap">
+ <div class="section-kicker">13-year ATAB Senior Vice President tenure</div><h2 class="section-title">Single-Handed Creation & Three-Nation Expansion of ATAB War College</h2>
+ <p class="lead">Throughout his 13-year tenure as Senior Vice President in ATAB training, Keshav Mazumdar personally administered online courses, designed online examinations, and tested <strong>2,500 American soldiers</strong>. Because ATAB did not have an online War College portal, he created the online War College for America and then established two additional portals for <strong>Spain</strong> and <strong>Greece</strong>—expanding ATAB War College across three countries entirely alone, without assistance, and on his own personal funds and expenses.</p>
+ <div class="grid">
+  <article class="card"><div class="stat">2,500</div><div class="stat-label">American soldiers tested online</div><p>Over a 13-year ATAB Senior Vice President training tenure, Keshav Mazumdar alone administered online courses, created online examinations, and conducted online testing of 2,500 American soldiers.</p></article>
+  <article class="card"><h3>Online War College for America</h3><p>Created ATAB's online War College portal for the United States from the ground up when none existed, enabling structured online instruction and soldier examinations.</p></article>
+  <article class="card"><h3>Three-Country Expansion (US, Spain & Greece)</h3><p>Built and launched two additional ATAB War College portals for Spain and Greece—expanding the War College across three countries single-handedly, with zero outside assistance and entirely at his own expense.</p></article>
+ </div>
+</div></section>
+
+<section id="recognition"><div class="wrap">
+ <div class="section-kicker">Global operational impact</div><h2 class="section-title">International Commendations & Proven Life-Saving Systems</h2>
+ <p class="lead">The operational effectiveness of Keshav Mazumdar's security methodologies and warfare systems has earned formal international recognition from senior defence and law enforcement leadership, who have directly conveyed their impact to the Government of India.</p>
+ <div class="grid">
+  <article class="card"><h3>Philippine Army Commendation</h3><p><strong>Major General Raul Relano</strong>, Deputy General Officer Commanding (GOC) of the Philippine Army, formally conveyed to the Government of India that Keshav Mazumdar's warfare and security systems have saved many lives in operational theatres.</p></article>
+  <article class="card"><h3>Uganda Police Force Recognition</h3><p>The <strong>Uganda Police</strong> officially conveyed to the Government of India that his tactical intelligence and security systems have been instrumental in protecting personnel and saving numerous lives on the ground.</p></article>
+  <article class="card"><h3>European Intelligence Leadership</h3><p>Serving as a <strong>Board Member of the European Intelligence Academy (Athens)</strong> and <strong>Senior Advisor at RIEAS (Greece)</strong>, contributing directly to European and international intelligence scholarship and strategic doctrine.</p></article>
+ </div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+ <div class="section-kicker">India portfolio</div><h2 class="section-title">Security, Advisory & Professional Instruction</h2>
+ <div class="grid">
+  <article class="card"><h3>Warfare Systems Design</h3><p>Architectural design of next-generation warfare systems integrating intelligence, tactical command, and multi-domain security capabilities.</p></article>
+  <article class="card"><h3>Combat & Strategic Advisory</h3><p>High-level combat and strategic advisory contributions supporting national security forces, counterterrorism operations, and defence leadership.</p></article>
+  <article class="card"><h3>Intelligence Instruction</h3><p>Senior instruction and executive leadership training in intelligence operations, counterintelligence, and anti-terrorism doctrine.</p></article>
+ </div>
+ <div class="gold-rule"></div>
+ <div class="security"><strong>Operational discretion:</strong> Specific operational deployments, sensitive tactical methodologies, and restricted institutional engagements are maintained in strict confidence in accordance with national security protocols.</div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+ <div class="section-kicker">International standing</div><h2 class="section-title">Credentials, Certifications & Global Appointments</h2>
+ <div class="grid">
+  <article class="card"><div class="stat">53</div><div class="stat-label">International credentials & certifications</div><p>Distinguished portfolio of international accreditations, fellowships, and specialized certifications across intelligence, counterterrorism, and strategic security.</p></article>
+  <article class="card"><h3>Security & Anti-Terrorism Accreditations</h3><p>Holds premier international designations including Anti-Terrorism Officer (ATO), Certified Master Anti-Terrorism Specialist (CMAS), Certified Anti-Terrorism Specialist (CAS), Certified Protection Officer (CPO), ASC, and CRC.</p></article>
+  <article class="card"><h3>International Academic & Training Leadership</h3><p>Board Member at the European Intelligence Academy (Athens), Senior Advisor at RIEAS, builder of the ATAB War College across the US, Spain, and Greece, and lead architect of the ATAB Certified Intelligence Officer programme.</p></article>
+ </div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+ <div class="section-kicker">Research & references</div><h2 class="section-title">Published Work & Professional References</h2>
+ <p class="lead">Selected public references relating to intelligence-led warfare systems, international advisory appointments, and training leadership.</p>
+ <ul class="source-list">
+  <li><a href="https://www.ijnrd.org/viewpaperforall.php?paper=IJNRDTH00012" target="_blank" rel="noopener">New System of Warfare Using Intelligence — IJNRD, January 2023</a></li>
+  <li><a href="https://www.rieas.gr/blog/3222-keshav-mazumdar-rieas-international-advisor-antiterrorism-officer-cpo-cas-cmas-fnwc-asc-crc" target="_blank" rel="noopener">Keshav Mazumdar — RIEAS Senior & International Advisor Profile</a></li>
+  <li><a href="https://euintelligenceacademy.eu/about-us/" target="_blank" rel="noopener">European Intelligence Academy (Athens) — Board & About Us</a></li>
+  <li><a href="https://rieas.gr/images/rieasnews/atabwarcollegeurope.pdf" target="_blank" rel="noopener">ATAB Certified Intelligence Officer Programme Material</a></li>
+ </ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <div class="section-kicker">Professional enquiries</div><h2 class="section-title">Contact & Official Enquiries</h2>
+ <p class="lead">For official correspondence, strategic defence consultations, speaking engagements, research collaboration, and executive training enquiries, please connect through official channels.</p>
+ <div class="security">Official contact details will be published here upon confirmation of your preferred correspondence address or enquiry portal.</div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Keshav Mazumdar · Warfare Systems & Strategic Security<br><span class="note">Official Portfolio · Sensitive operational details remain confidential</span></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(clean_html)
+
+assert not clean_html.lstrip().startswith("html_content")
+assert not clean_html.rstrip().endswith('print("Saved index.html successfully.")')
+print("Verified clean index.html, length:", len(clean_html))
