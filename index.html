@@ -34,10 +34,20 @@ section{padding:74px 0;border-bottom:1px solid rgba(215,173,82,.2)}.section-kick
 .stat{font-size:2.6rem;color:var(--bright);font-weight:bold}.stat-label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#d4c39d}
 .pill{display:inline-block;border:1px solid var(--line);padding:8px 12px;margin:5px 5px 0 0;color:#e8d5a7;font-size:.85rem}
 .source-list li{margin:12px 0}.source-list a{text-decoration:none}.source-list a:hover{text-decoration:underline}
+
+/* Commemorative Memoirs & Honors Gallery */
+.honors-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:32px;align-items:start}
+.honor-frame{background:linear-gradient(145deg,#19150e,#0c0b09);border:2px solid var(--gold);padding:16px;box-shadow:0 12px 36px rgba(0,0,0,.85),inset 0 0 24px rgba(215,173,82,.08)}
+.honor-frame img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.honor-caption{padding-top:16px}
+.honor-caption h3{color:var(--bright);margin:0 0 8px;font-size:1.18rem}
+.honor-caption p{color:#d8cbaa;margin:0;font-size:.96rem;line-height:1.65}
+
 footer{padding:34px 0 48px;text-align:center;color:#b8a780;font-size:.88rem}.security{border:1px solid var(--line);padding:18px 22px;background:#100e0a;color:#dfd0aa;line-height:1.7}
 
 @media(max-width:800px){
  .grid{grid-template-columns:1fr}
+ .honors-grid{grid-template-columns:1fr}
  .profile{grid-template-columns:1fr}
  .portrait{max-width:440px}
  .banner-showcase img{width:100%;height:auto;max-height:none;object-fit:contain}
@@ -45,7 +55,7 @@ footer{padding:34px 0 48px;text-align:center;color:#b8a780;font-size:.88rem}.sec
  .brand{align-items:flex-start}
  .brand .crest:last-child{display:none}
 }
-@media(prefers-reduced-motion:no-preference){.card{transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:var(--bright)}}
+@media(prefers-reduced-motion:no-preference){.card,.honor-frame{transition:transform .25s,border-color .25s}.card:hover,.honor-frame:hover{transform:translateY(-4px);border-color:var(--bright)}}
 </style>
 </head>
 <body>
@@ -129,6 +139,26 @@ footer{padding:34px 0 48px;text-align:center;color:#b8a780;font-size:.88rem}.sec
   <article class="card"><h3>Uganda Police Force Recognition</h3><p>The <strong>Uganda Police</strong> officially conveyed to the Government of India that his tactical intelligence and security systems have been instrumental in protecting personnel and saving numerous lives on the ground.</p></article>
   <article class="card"><h3>European Intelligence Leadership</h3><p>Serving as a <strong>Board Member of the European Intelligence Academy (Athens)</strong> and <strong>Senior Advisor at RIEAS (Greece)</strong>, contributing directly to European and international intelligence scholarship and strategic doctrine.</p></article>
  </div>
+
+ <div class="gold-rule"></div>
+
+ <div class="honors-grid">
+  <figure class="honor-frame" style="margin:0">
+   <img src="photo3.jpg" alt="Commemorative Plaque — Memoir of Respect and Honor presented to Shri Keshav Mazumdar on behalf of the Governor of Mizoram and the Ministry of Social Justice and Empowerment, Government of India">
+   <figcaption class="honor-caption">
+    <h3>Memoir of Respect &amp; Honor — Commemorative Plaque</h3>
+    <p>Dedicated to Shri Keshav Mazumdar on behalf of the <strong>Governor of Mizoram, General (Dr) Vijay Kumar Singh, PVSM, AVSM, YSM (Retd)</strong>, and the <strong>Ministry of Social Justice and Empowerment, Government of India</strong>, honoring <em>Project Army XXI</em> and lifelong efforts in soldier protection and combat intelligence frameworks.</p>
+   </figcaption>
+  </figure>
+
+  <figure class="honor-frame" style="margin:0">
+   <img src="photo4.jpg" alt="Commemorative Memoir honoring 30 Years of Dedicated Service by Keshav Chandra Mazumdar, issued by General V. K. Singh, Honorable Governor of Mizoram">
+   <figcaption class="honor-caption">
+    <h3>30 Years of Dedicated Service — Commemorative Memoir</h3>
+    <p>Issued by <strong>General V. K. Singh, Honorable Governor of Mizoram</strong>, recognizing three decades of pioneering leadership in HUMINT, Counter-Intelligence, Force Protection, <em>Virtual Staff Officer</em>, <em>Project Army 22</em>, CRPF training in Bijapur, and international endorsements from the Armed Forces of the Philippines, Uganda, and Admiral D. Kikarius.</p>
+   </figcaption>
+  </figure>
+ </div>
 </div></section>
 
 <section id="portfolio"><div class="wrap">
@@ -171,11 +201,4 @@ footer{padding:34px 0 48px;text-align:center;color:#b8a780;font-size:.88rem}.sec
 <footer><div class="wrap">© <span id="year">2026</span> Keshav Mazumdar · Warfare Systems & Strategic Security<br><span class="note">Official Portfolio · Sensitive operational details remain confidential</span></div></footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
-</html>"""
-
-with open("index.html", "w", encoding="utf-8") as f:
-    f.write(clean_html)
-
-assert not clean_html.lstrip().startswith("html_content")
-assert not clean_html.rstrip().endswith('print("Saved index.html successfully.")')
-print("Verified clean index.html, length:", len(clean_html))
+</html>
